@@ -47,10 +47,11 @@ This page is a summary of the launcher features and their development status to 
 | **Sidebar** |  |  |
 | **Translation** |  |  |
 | German | Beta |  |
-| Dutch  |      |  |
-| French |      |  |
-| Swedish |   |   |
-| Spanish |   |   |
+| Dutch  |      | Existing .ts file |
+| French |      | Existing .ts file |
+| Swedish |   | Existing .ts file  |
+| Spanish |   | Existing .ts file  |
+| Romanian |   | Existing .ts file  |
 
 
 
