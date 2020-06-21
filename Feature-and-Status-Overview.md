@@ -45,6 +45,12 @@ This page is a summary of the launcher features and their development status to 
 | RSS Feeds | In Progress |  |
 | Color Mode | Beta |  |
 | **Sidebar** |  |  |
+| **Translation** |  |  |
+| German | Beta |  |
+| Dutch  |      |  |
+| French |      |  |
+| Swedish |   |   |
+| Spanish |   |   |
 
 
 
