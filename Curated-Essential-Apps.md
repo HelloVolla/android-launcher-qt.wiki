@@ -3,8 +3,8 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | Category  | App           | Availability    | Source                                            | Included |
 | --------- | ------------- | --------------- | -------------------------------------------------------- | --- |
 | Dialer    | Dialer        | AOSP            |                                                          | ✓  |
-| Messanger | Signal        | Aurora          | https://github.com/signalapp/Signal-Android              | ?  | 
-| Messanger | Silence       | Aurora          | https://f-droid.org/en/packages/org.smssecure.smssecure/ | ?  |  
+| Messanger | Signal        | Aurora          | https://github.com/signalapp/Signal-Android              | Candidate | 
+| Messanger | Silence       | Aurora          | https://f-droid.org/en/packages/org.smssecure.smssecure/ | Candidate  |  
 | Mesaanger | Messaging     | AOSP            | **Provisionally because of database issue**              | ✓  |
 | Camera    | Camera        | BSP             | **Mediatek app**                                         | ✓  | 
 | Mail      | Mail          | AOSP            |                                                          | ✓  |
@@ -24,6 +24,6 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | Store     | Aurora        | F-Droid         | https://gitlab.com/AuroraOSS/AuroraStore                 | ✓  |
 | Music     | Music Player  | F-Droid, Aurora | https://github.com/MaxFour/Music-Player                  | ✓  |
 | Maps      | ~~PocketMaps~~| F-Droid, Aurora | https://github.com/junjunguo/PocketMaps                  | No |
-| Maps      | **OSMAnd+ **  | F-Droid         | https://f-droid.org/de/packages/net.osmand.plus/         | ?  |
-| Maps      | Metager Maps  | Aurora          | https://metager3.de/en/app                               | ?  |
+| Maps      | **OSMAnd+ **  | F-Droid         | https://f-droid.org/de/packages/net.osmand.plus/         | Candidate |
+| Maps      | Metager Maps  | Aurora          | https://metager3.de/en/app                               | Candidate |
 | Tasks     |               |                 |                                                          |    |
