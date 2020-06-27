@@ -24,6 +24,6 @@ The following list is a proposal for the pre-installed core apps of Volla OS.
 | Store     | Aurora        | F-Droid         | [Repository](https://gitlab.com/AuroraOSS/AuroraStore)                 | ✓         |
 | Music     | Music Player  | F-Droid, Aurora | [Repository](https://github.com/MaxFour/Music-Player)                  | ✓         |
 | Maps      | ~~PocketMaps~~| F-Droid, Aurora | [Repository](https://github.com/junjunguo/PocketMaps)                  | Discarded |
-| Maps      | **OSMAnd+ **  | F-Droid         | [Repository](https://f-droid.org/de/packages/net.osmand.plus)          | Candidate |
+| Maps      | **OSMAnd+ **  | F-Droid         | [Repository](https://f-droid.org/de/packages/net.osmand.plus)          | ✓ |
 | Maps      | Metager Maps  | Aurora          | [Repository](https://metager3.de/en/app)                               | Candidate |
 | Tasks     |               |                 |                                                                        |           |
