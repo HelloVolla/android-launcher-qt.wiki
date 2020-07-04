@@ -44,6 +44,9 @@ This page is a summary of the launcher features and their development status to 
 | Sidebar |  |  |
 | RSS Feeds | In Progress |  |
 | Color Mode | Beta |  |
+| **On Boarding** |  |  |
+| Navigation |  |  |
+| Setup      |  |  |
 | **Sidebar** |  |  |
 | **Translation** |  |  |
 | German | Beta |  |
