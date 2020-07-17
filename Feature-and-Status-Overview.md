@@ -43,7 +43,7 @@ This page is a summary of the launcher features and their development status to 
 | Quickmenu | In Progress |  |
 | Sidebar |  |  |
 | RSS Feeds | In Progress |  |
-| Color Mode | Beta |  |
+| Color Mode | Beta | Needs to update system settings implicitly |
 | **On Boarding** |  |  |
 | Navigation |  |  |
 | Setup      |  |  |
