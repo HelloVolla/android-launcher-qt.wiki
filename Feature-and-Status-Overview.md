@@ -5,7 +5,7 @@ This page is a summary of the launcher features and their development status to 
 | Feature | Status | Comments |
 | -------- | -------- | -------- |
 | **Springboard**    |      |      |
-| Contact suggestions | Beta | smart sorting peding |
+| Contact suggestions | Beta | smart sorting pending |
 | Make call | Beta | using androidnative pending |
 | Send SMS | Beta | using androidnative pending |
 | Send MMS |    |    |
@@ -20,11 +20,11 @@ This page is a summary of the launcher features and their development status to 
 | People | Beta | Should consider further channels |
 | People Interaction | Beta | using androidnative pending |
 | People Filter | Beta |  |
-| Threads SMS and MMS | Beta | MMS needs to be tested |
+| Threads SMS and MMS | Beta |  |
 | Threads Email | | |
 | Threads WhatsApp | |  |
 | Threads Filter | Beta |  |
-| News RSS Source | Beta | dynamic channels via settings pending |
+| News RSS Source | Done |  |
 | News Twitter Source |  |  |
 | News Filter | Beta |  |
 | **News Channel** |  |  |
@@ -40,9 +40,9 @@ This page is a summary of the launcher features and their development status to 
 | App Reorderung |  |  |
 | App Groups | Beta |  |
 | **Settings** |  |  |
-| Quickmenu | In Progress |  |
+| Quickmenu | Done |  |
 | Sidebar |  |  |
-| RSS Feeds | In Progress |  |
+| RSS Feeds | Done |  |
 | Color Mode | Beta | Needs to update system settings implicitly |
 | **On Boarding** |  |  |
 | Navigation |  |  |
