@@ -19,11 +19,11 @@ This page is a summary of the launcher features and their development status to 
 | **Collections** |    |    |
 | People | Beta | Should consider further channels |
 | People Interaction | Beta | using androidnative pending |
-| People Filter | Beta |  |
-| Threads SMS and MMS | Beta |  |
+| People Filter | Done |  |
+| Threads SMS and MMS | Done |  |
 | Threads Email | | |
 | Threads WhatsApp | |  |
-| Threads Filter | Beta |  |
+| Threads Filter | Done |  |
 | News RSS Source | Done |  |
 | News Twitter Source |  |  |
 | News Filter | Beta |  |
@@ -38,25 +38,27 @@ This page is a summary of the launcher features and their development status to 
 | App Grid | Beta |  |
 | App Filter | Beta |  |
 | App Reorderung |  |  |
-| App Groups | Beta |  |
+| App Groups |  |  |
 | **Settings** |  |  |
 | Quickmenu | Done |  |
 | Sidebar |  |  |
 | RSS Feeds | Done |  |
-| Color Mode | Beta | Needs to update system settings implicitly |
+| Color Mode | Done | Open issue to control system UI mode |
 | **On Boarding** |  |  |
 | Navigation |  |  |
 | Setup      |  |  |
 | **Sidebar** |  |  |
 | **Translation** |  |  |
 | German | Beta |  |
-| Dutch  |      | Existing .ts file |
-| French |      | Existing .ts file |
-| Swedish |   | Existing .ts file  |
-| Spanish |   | Existing .ts file  |
-| Romanian |   | Existing .ts file  |
-
-
+| Dutch  | Beta     |  |
+| French | Beta |  |
+| Swedish | Beta |  |
+| Spanish | Beta |  |
+| Romanian | Beta |   |
+| Finnish |  | Existing .ts file  |
+| Slovak |  | Existing .ts file  |
+| Bulgarian |  | Existing .ts file  |
+| Italian |  | Existing .ts file  |
 
 
 
