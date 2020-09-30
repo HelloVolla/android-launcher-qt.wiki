@@ -6,21 +6,22 @@ This page is a summary of the launcher features and their development status to 
 | -------- | -------- | -------- |
 | **Springboard**    |      |      |
 | Contact suggestions | Beta | smart sorting pending |
-| Make call | Beta | using androidnative pending |
-| Send SMS | Beta | using androidnative pending |
+| Make call | Done |  |
+| Send SMS | Done |  |
 | Send MMS |    |    |
 | Send Email | Beta |  |
 | Send WhatsApp |  |    |
 | Open Webpage | Done |    |
 | Search Web | Done |    |
 | Create Note | Alpha | Saves plain text file |
-| Create Event |    |    |
+| Create Event | In Progress |    |
 | Search Route |    |    |
 | **Collections** |    |    |
 | People | Beta | Should consider further channels |
-| People Interaction | Beta | using androidnative pending |
+| People Interaction | Done |   |
 | People Filter | Done |  |
 | Threads SMS and MMS | Done |  |
+| Threads Send Messages |   |  |
 | Threads Email | | |
 | Threads WhatsApp | |  |
 | Threads Filter | Done |  |
@@ -32,7 +33,7 @@ This page is a summary of the launcher features and their development status to 
 | RSS Article Filter | Beta |  |
 | Twitter Post List |  |  |
 | Twitter Post Filter |  |  |
-| Article View | Beta |  |
+| Article View | Done |  |
 | Tweet View |  |  |
 | **Apps** |  |  |
 | App Grid | Beta |  |
@@ -55,10 +56,10 @@ This page is a summary of the launcher features and their development status to 
 | Swedish | Beta |  |
 | Spanish | Beta |  |
 | Romanian | Beta |   |
-| Finnish |  | Existing .ts file  |
-| Slovak |  | Existing .ts file  |
-| Bulgarian |  | Existing .ts file  |
-| Italian |  | Existing .ts file  |
+| Finnish | Beta |   |
+| Slovak | Beta |   |
+| Bulgarian | Beta |    |
+| Italian | Beta |    |
 
 
 
