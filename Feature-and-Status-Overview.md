@@ -5,7 +5,7 @@ This page is a summary of the launcher features and their development status to 
 | Feature | Status | Comments |
 | -------- | -------- | -------- |
 | **Springboard**    |      |      |
-| Contact Cuggestions | Beta | Smart sorting and removing @ pending |
+| Contact Cuggestions | Beta | Smart sorting and removing mandatory @ pending |
 | Make Call | Done |  |
 | Send SMS | Done |  |
 | Send MMS |    |    |
