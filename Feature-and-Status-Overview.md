@@ -5,8 +5,8 @@ This page is a summary of the launcher features and their development status to 
 | Feature | Status | Comments |
 | -------- | -------- | -------- |
 | **Springboard**    |      |      |
-| Contact suggestions | Beta | smart sorting pending |
-| Make call | Done |  |
+| Contact Cuggestions | Beta | Smart sorting and removing @ pending |
+| Make Call | Done |  |
 | Send SMS | Done |  |
 | Send MMS |    |    |
 | Send Email | Beta |  |
@@ -17,7 +17,8 @@ This page is a summary of the launcher features and their development status to 
 | Create Event | In Progress |    |
 | Search Route |    |    |
 | **Collections** |    |    |
-| People | Beta | Should consider further channels |
+| People | Done |  |
+| People Conversation | Beta | Should consider more channels |
 | People Interaction | Done |   |
 | People Filter | Done |  |
 | Threads SMS and MMS | Done |  |
@@ -37,7 +38,7 @@ This page is a summary of the launcher features and their development status to 
 | Tweet View |  |  |
 | **Apps** |  |  |
 | App Grid | Beta |  |
-| App Filter | Beta |  |
+| App Filter | Done |  |
 | App Reorderung |  |  |
 | App Groups |  |  |
 | **Settings** |  |  |
