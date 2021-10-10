@@ -5,12 +5,13 @@ This page is a summary of the launcher features and their development status to 
 | Feature | Status | Comments |
 | -------- | -------- | -------- |
 | **Springboard**    |      |      |
-| Contact Cuggestions | Beta | Smart sorting and removing mandatory @ pending |
+| Contact Suggestions | Done | Smart sorting and removing mandatory @ pending |
 | Make Call | Done |  |
 | Send SMS | Done |  |
 | Send MMS |    |    |
 | Send Email | Beta |  |
 | Send WhatsApp |  |    |
+| Send Signal |  |    |
 | Open Webpage | Done |    |
 | Search Web | Done |    |
 | Create Note | Alpha | Saves plain text file |
@@ -22,45 +23,47 @@ This page is a summary of the launcher features and their development status to 
 | People Interaction | Done |   |
 | People Filter | Done |  |
 | Threads SMS and MMS | Done |  |
-| Threads Send Messages |   |  |
+| Threads Send Messages | Done | MMS not yet supported |
 | Threads Email | | |
 | Threads WhatsApp | |  |
+| Threads Signal | |  |
 | Threads Filter | Done |  |
 | News RSS Source | Done |  |
+| News Atom Source | Done |  |
 | News Twitter Source |  |  |
-| News Filter | Beta |  |
+| News Filter | Done |  |
 | **News Channel** |  |  |
-| RSS Article List | Beta |  |
-| RSS Article Filter | Beta |  |
+| RSS Article List | Done |  |
+| RSS Article Filter | Donw |  |
 | Twitter Post List |  |  |
 | Twitter Post Filter |  |  |
 | Article View | Done |  |
 | Tweet View |  |  |
 | **Apps** |  |  |
-| App Grid | Beta |  |
+| App Grid | Done |  |
 | App Filter | Done |  |
-| App Reorderung |  |  |
+| App Reordering |  |  |
 | App Groups |  |  |
 | **Settings** |  |  |
-| Quickmenu | Done |  |
+| Shortcuts | Done |  |
 | Sidebar |  |  |
-| RSS Feeds | Done |  |
-| Color Mode | Done | Open issue to control system UI mode |
+| Feeds | Done |  |
+| Color Mode | Done |  |
 | **On Boarding** |  |  |
 | Navigation |  |  |
 | Setup      |  |  |
 | **Sidebar** |  |  |
 | **Translation** |  |  |
-| German | Beta |  |
-| Dutch  | Beta     |  |
-| French | Beta |  |
-| Swedish | Beta |  |
-| Spanish | Beta |  |
-| Romanian | Beta |   |
-| Finnish | Beta |   |
-| Slovak | Beta |   |
-| Bulgarian | Beta |    |
-| Italian | Beta |    |
+| German | Done |  |
+| Dutch  | Done |  |
+| French | Done |  |
+| Swedish | Done |  |
+| Spanish | Done |  |
+| Romanian | Done |   |
+| Finnish | Done |   |
+| Slovak | Done |   |
+| Bulgarian | Done |    |
+| Italian | Done |    |
 
 
 
