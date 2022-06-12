@@ -1,3 +1,9 @@
+## 2.0.12 (Beta)
+
+* Fix for app retrieval in separate thread
+* Fix for adapting day and night mode switch from system settings
+* Experimental fix for missing suggestions for contacts in springboard
+
 ## 2.0.11 (Beta)
 
 * Sending Signal messages from springboard
