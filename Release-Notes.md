@@ -1,3 +1,33 @@
+## 2.0.11 (Beta)
+
+* Sending Signal messages from springboard
+* Opening Signal conversation from contact collection
+* Capturing calendar event from springboard
+   * _Tomorrow 11 a.m. Shopping_
+   * _Mittwoch 12:30 - 13:00 Uh4 Zahnarzt_
+   * _22/07/12 5 - 6 p.m. Meeting with Peter_
+* Group apps by 
+   * Most used and other apps
+   * Most used and other categories
+* Setting for security mode (should be invisible on devices without the security mode feature)
+* Notes
+   * Create notes from springboard that are stored for the notes collection
+   * Notes collection for notes, that have been created in the launcher
+   * Create note form notes collection view
+   * Show a note by tapping on entry in notes collection view
+   * Edit and save notes 
+   * Pin notes at the top of the notes collection
+* Fix for supporting third party keyboards for message reply
+* Fix for springboard headline color after switching color theme
+* Fix for switching search engine in settings
+* Fix for default blur filter setting for background image
+* Fix for extended file access permissions
+
+### Known issues
+
+* Pending implementation of Signal messages into threads collection and conversation view
+* Randomly missing communication suggestions for contacts on springboard
+
 ## 1.9.11
 
 * Fix for SMS reply in conversation or thread view 
