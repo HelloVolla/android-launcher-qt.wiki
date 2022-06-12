@@ -27,6 +27,8 @@
 
 * Pending implementation of Signal messages into threads collection and conversation view
 * Randomly missing communication suggestions for contacts on springboard
+* Source setting has not impact yet
+* Translations are not complete
 
 ## 1.9.11
 
