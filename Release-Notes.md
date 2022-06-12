@@ -1,3 +1,7 @@
+## 2.0.14 (Beta)
+
+* Experimental fix for keeping the activity alive
+
 ## 2.0.12 (Beta)
 
 * Fix for app retrieval in separate thread
