@@ -1,3 +1,7 @@
+## 2.0.15 (Beta)
+
+* Fix for scrolling in news articles
+
 ## 2.0.14 (Beta)
 
 * Experimental fix for keeping the activity alive
