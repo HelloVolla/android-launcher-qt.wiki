@@ -1,3 +1,9 @@
+## 2.0.16 (Beta)
+
+* Fix for sending short messages from springboard
+* Fix for updating contacts
+* Completed German translation
+
 ## 2.0.15 (Beta)
 
 * Fix for scrolling in news articles
