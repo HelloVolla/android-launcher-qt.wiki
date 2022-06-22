@@ -1,3 +1,13 @@
+## 2.0.17 (Beta)
+
+* Fix for font color in shortcut settings menu
+* Fix for contextual menu for apps. The error resulted in apps no longer being able to be called. 
+* Fix for showing pinned shortcuts
+
+### Known issues
+
+* Adding pinned shortcuts from the browser fails in the launcher app.
+
 ## 2.0.16 (Beta)
 
 * Fix for sending short messages from springboard
