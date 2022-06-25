@@ -1,3 +1,12 @@
+## 2.9.18 (Beta)
+
+* Fix for apps no longer being able to be called after closing the contextual menu.
+* Fix for adding pinned shortcuts
+
+### Known issues
+
+* Some mussing translations for toasts.
+
 ## 2.0.17 (Beta)
 
 * Fix for font color in shortcut settings menu
