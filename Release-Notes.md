@@ -1,4 +1,8 @@
-## 2.9.18 (Beta)
+## 2.0.19 (Beta)
+
+* added language support for Czech and Danish
+
+## 2.0.18 (Beta)
 
 * Fix for apps no longer being able to be called after closing the contextual menu.
 * Fix for adding pinned shortcuts
