@@ -1,3 +1,9 @@
+## 2.0.20
+
+* Custom email app icon prepared for new default app K9
+* Hidden source setting since deep Signal integration is implemented
+* Fix for app group default setting
+
 ## 2.0.19 (Beta)
 
 * added language support for Czech and Danish
