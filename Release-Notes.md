@@ -1,4 +1,8 @@
-## 2.0.20
+## 2.0.21
+
+* Fix for images in the threads collection
+
+## 2.0.20 (Beta)
 
 * Custom email app icon prepared for new default app K9
 * Hidden source setting since deep Signal integration is implemented
