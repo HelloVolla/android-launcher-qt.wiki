@@ -1,3 +1,11 @@
+## 2.0.24
+
+* Fix for German translation
+
+## 2.0.22
+
+* Fix for transparency mode
+
 ## 2.0.21
 
 * Fix for images in the threads collection
