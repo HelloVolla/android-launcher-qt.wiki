@@ -8,25 +8,25 @@ This page is a summary of the launcher features and their development status to 
 | Contact Suggestions | Done | Smart sorting and removing mandatory @ pending |
 | Make Call | Done |  |
 | Send SMS | Done |  |
-| Send MMS |    |    |
+| Send MMS | Done |    |
 | Send Email | Beta |  |
 | Send WhatsApp |  |    |
-| Send Signal |  |    |
+| Send Signal | Beta | Sending messages and calling Signal thread |
 | Open Webpage | Done |    |
 | Search Web | Done |    |
-| Create Note | Alpha | Saves plain text file |
-| Create Event | In Progress |    |
+| Create Note | Done | Implemented as collection |
+| Create Event | Done |    |
 | Search Route |    |    |
 | **Collections** |    |    |
 | People | Done |  |
-| People Conversation | Beta | Should consider more channels |
+| People Conversation | Done | More channels like Signal planned |
 | People Interaction | Done |   |
 | People Filter | Done |  |
 | Threads SMS and MMS | Done |  |
-| Threads Send Messages | Done | MMS not yet supported |
+| Threads Signal | Done | In Progress |
+| Threads Send Messages | Done | Signal integration planned |
 | Threads Email | | |
 | Threads WhatsApp | |  |
-| Threads Signal | |  |
 | Threads Filter | Done |  |
 | News RSS Source | Done |  |
 | News Atom Source | Done |  |
@@ -34,7 +34,7 @@ This page is a summary of the launcher features and their development status to 
 | News Filter | Done |  |
 | **News Channel** |  |  |
 | RSS Article List | Done |  |
-| RSS Article Filter | Donw |  |
+| RSS Article Filter | Done |  |
 | Twitter Post List |  |  |
 | Twitter Post Filter |  |  |
 | Article View | Done |  |
@@ -43,12 +43,13 @@ This page is a summary of the launcher features and their development status to 
 | App Grid | Done |  |
 | App Filter | Done |  |
 | App Reordering |  |  |
-| App Groups |  |  |
+| App Groups | Done |  |
 | **Settings** |  |  |
 | Shortcuts | Done |  |
-| Sidebar |  |  |
 | Feeds | Done |  |
-| Color Mode | Done |  |
+| Theme | Done |  |
+| User Interface | Done |  |
+| Message Sources | In Progress |  |
 | **On Boarding** |  |  |
 | Navigation |  |  |
 | Setup      |  |  |
@@ -56,6 +57,7 @@ This page is a summary of the launcher features and their development status to 
 | **Translation** |  |  |
 | German | Done |  |
 | Dutch  | Done |  |
+| Danish | Planned |    |
 | French | Done |  |
 | Swedish | Done |  |
 | Spanish | Done |  |
