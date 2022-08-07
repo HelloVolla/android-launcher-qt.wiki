@@ -1,3 +1,7 @@
+## 2.0.25
+
+* Fix for saving and updating notes in the Volla Launcher
+
 ## 2.0.24
 
 * Fix for German translation
