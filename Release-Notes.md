@@ -1,3 +1,9 @@
+## 2.0.32
+
+* More frequent updates for app groups by recent statistics
+* Fix for notes background
+* Fix for contacts suggestions
+
 ## 2.0.25
 
 * Fix for saving and updating notes in the Volla Launcher
