@@ -1,4 +1,4 @@
-## 2.0.32
+## 2.0.31
 
 * More frequent updates for app groups by recent statistics
 * Fix for notes background
