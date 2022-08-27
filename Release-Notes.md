@@ -1,5 +1,6 @@
 ## 2.0.31
 
+* Language support for Danish and Belarus
 * Fix for app statistics
 * Fix for spinner and app update after each call of the launcher
 
