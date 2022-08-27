@@ -1,5 +1,10 @@
 ## 2.0.31
 
+* Fix for app statistics
+* Fix for spinner and app update after each call of the launcher
+
+## 2.0.30
+
 * More frequent updates for app groups by recent statistics
 * Fix for notes background
 * Fix for contacts suggestions
