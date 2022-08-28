@@ -1,4 +1,4 @@
-## 2.0.31
+## 2.0.32
 
 * Language support for Danish and Belarus
 * Fix for app statistics
