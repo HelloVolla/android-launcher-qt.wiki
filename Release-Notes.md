@@ -1,3 +1,12 @@
+## 2.0.39
+
+* Fix for accessibility of red dot menu after hiding keyboard
+
+## 2.0.37
+
+* Fix for endless spinner in news collection
+* Fix for partly hidden message field
+
 ## 2.0.32
 
 * Language support for Danish and Belarus
