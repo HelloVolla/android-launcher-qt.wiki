@@ -1,5 +1,6 @@
 ## 2.1.0 (Beta)
 
+* Introducing on boarding for first start
 * Preparation of Signal integration
 * Fix of badge for missing calls
 * Fix of duplicated notes after editing, failed parsing and jumping cursor in text editor
