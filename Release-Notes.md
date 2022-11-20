@@ -1,3 +1,9 @@
+## 2.1.0 (Beta)
+
+* Preparation of Signal integration
+* Fix of badge for missing calls
+* Fix of duplicated notes after editing, failed parsing and jumping cursor in text editor
+
 ## 2.0.39
 
 * Fix for accessibility of red dot menu after hiding keyboard
