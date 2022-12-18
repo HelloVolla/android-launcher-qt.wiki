@@ -1,3 +1,9 @@
+## 2.1.3 (Beta)
+
+* Introducing launcher reset option
+* Fixes for some translations
+* Hidden Signal integration option for release
+
 ## 2.1.0 (Beta)
 
 * Introducing on boarding for first start
