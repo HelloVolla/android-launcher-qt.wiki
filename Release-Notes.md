@@ -1,8 +1,10 @@
-## 2.1.3 (Beta)
+## 2.1.6
 
-* Introducing launcher reset option
-* Fixes for some translations
-* Hidden Signal integration option for release
+* Additional permissions for security mode 
+
+## 2.1.5
+
+* Fixes for on boarding and collections
 
 ## 2.1.0 (Beta)
 
