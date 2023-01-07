@@ -1,3 +1,10 @@
+## 2.1.7 (beta)
+
+* Fix for start and close loop for updates from old releases
+* Fix for wrong parsed dates in message conversations
+* Fix for case sensitive sorted apps 
+* Fix for adding shortcuts with the popup list in the related settings 
+
 ## 2.1.6
 
 * Additional permissions for security mode 
