@@ -1,4 +1,9 @@
-## 2.1.7 (beta)
+## 2.1.8 (beta)
+
+* Fix for randomly missing contact properties in springboard
+* Minor spelling fixes
+
+## 2.1.7
 
 * Fix for start and close loop for updates from old releases
 * Fix for wrong parsed dates in message conversations
