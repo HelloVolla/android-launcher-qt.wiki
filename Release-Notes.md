@@ -1,4 +1,8 @@
-## 2.1.8 (beta)
+## 2.1.9 (beta)
+
+* Fix for black home screen if apps are selected for the initial view
+
+## 2.1.8
 
 * Fix for randomly missing contact properties in springboard
 * Minor spelling fixes
