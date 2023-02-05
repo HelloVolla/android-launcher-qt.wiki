@@ -1,4 +1,13 @@
-## 2.1.9 (beta)
+## 2.1.12 (beta)
+
+* Fix for black home screen if apps are selected for the initial view
+* Fix for error of missing functions for selected contact on the springboard
+
+## 2.1.11
+
+* Roll back to release 2.1.8 because of wrong swipe view index to show springboard at start
+
+## 2.1.9
 
 * Fix for black home screen if apps are selected for the initial view
 
