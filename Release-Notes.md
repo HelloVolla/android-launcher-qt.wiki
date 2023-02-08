@@ -1,3 +1,8 @@
+## 2.1.13 (beta)
+
+* Fix for springboard as selected start page
+* Fix for hiding background blur filter slider
+
 ## 2.1.12 (beta)
 
 * Fix for black home screen if apps are selected for the initial view
