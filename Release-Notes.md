@@ -1,3 +1,15 @@
+## 2.1.16 (beta)
+
+* Fix for calling apps with wrong launcher activity definition like NORA app. 
+
+## 2.1.15 (beta)
+
+* Fix for pinned shortcuts, that caused app crash and broken app icons and links in the app grid
+
+## 2.1.14
+
+* Scroll view for smart textfield on springboard
+
 ## 2.1.13 (beta)
 
 * Fix for springboard as selected start page
