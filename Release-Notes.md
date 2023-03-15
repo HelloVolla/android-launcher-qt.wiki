@@ -1,3 +1,7 @@
+## 2.1.17 (beta)
+
+* Fix for calling apps with a fall back for security exception
+
 ## 2.1.16 (beta)
 
 * Fix for calling apps with wrong launcher activity definition like NORA app. 
