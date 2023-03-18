@@ -1,3 +1,9 @@
+## 2.1.18
+
+* Fix for false positive link highlights in messages
+* Fix for endless spinner, if no contacts are stores in system contacts
+* Fix for not completely visible contact menu after long press on an contact in the contact collection
+
 ## 2.1.17 (beta)
 
 * Fix for calling apps with a fall back for security exception
