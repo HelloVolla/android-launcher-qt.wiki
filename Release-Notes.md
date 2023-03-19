@@ -1,4 +1,9 @@
-## 2.1.18
+## 2.1.19 (beta)
+
+* Fix for inconsistent default settings for haptic menus with vibration
+* Fix for visible blur filter slider in settings after app reset
+
+## 2.1.18 (beta)
 
 * Fix for false positive link highlights in messages
 * Fix for endless spinner, if no contacts are stores in system contacts
