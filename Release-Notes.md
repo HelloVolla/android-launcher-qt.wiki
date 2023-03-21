@@ -1,4 +1,4 @@
-## 2.1.19 (beta)
+## 2.1.19
 
 * Fix for inconsistent default settings for haptic menus with vibration
 * Fix for visible blur filter slider in settings after app reset
