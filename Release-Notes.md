@@ -1,3 +1,8 @@
+## 2.1.20 (beta)
+
+* Fix for repeating permission request for access to local user statistics
+* Experimental contact auto-completion without @-character
+
 ## 2.1.19
 
 * Fix for inconsistent default settings for haptic menus with vibration
