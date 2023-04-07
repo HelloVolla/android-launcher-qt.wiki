@@ -1,3 +1,8 @@
+## 2.1.21 (beta)
+
+* Fix for highlighting filtered suggestions
+* Additional custom app icons: Status.im, Socializer, freeOTP, QR Scanner, Twitter, Commerzbank photoTAN, Kickstarter, eBay Kleinanzeigen
+
 ## 2.1.20 (beta)
 
 * Fix for repeating permission request for access to local user statistics
