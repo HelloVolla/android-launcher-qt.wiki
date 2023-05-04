@@ -1,4 +1,15 @@
-## 2.1.21 (beta)
+## 2.2.0 (beta)
+
+* Introduction of Signal integration. Activate Signal integration in the app settings, if you have installed the Signal app
+* The Volla app uses the notification to capture Signal messages. Received and sent messages are not captured, if Signal is the active app 
+
+### Known issues:
+
+* Only single image attachments are considered in the message collection
+* If you directly reply with an image in the message collection, the Signal app is opened to choose the recipient and enter a text
+* If the Volla app or device has restartet, the Singal app will be opened for a direct reply.
+
+## 2.1.21
 
 * Fix for highlighting filtered suggestions
 * Additional custom app icons: Status.im, Socializer, freeOTP, QR Scanner, Twitter, Commerzbank photoTAN, Kickstarter, eBay Kleinanzeigen
