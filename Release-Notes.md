@@ -1,3 +1,10 @@
+## 2.2.1
+
+* For new Singal intergraion see the notes of the last beta release.
+* Fix for sending image only messages.
+* Fix for app font.
+* Fix for Signal integration preset.
+
 ## 2.2.0 (beta)
 
 * Introduction of Signal integration. Activate Signal integration in the app settings, if you have installed the Signal app
