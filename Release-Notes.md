@@ -1,4 +1,4 @@
-## 2.2.1
+## 2.2.2
 
 * For new Singal intergraion see the notes of the last beta release.
 * Fix for sending image only messages.
