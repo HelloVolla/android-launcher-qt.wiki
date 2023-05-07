@@ -1,9 +1,10 @@
-## 2.2.2
+## 2.2.3
 
 * For new Singal intergraion see the notes of the last beta release.
 * Fix for sending image only messages.
 * Fix for app font.
 * Fix for Signal integration preset.
+* Fox for not matching Signal contact names.
 
 ## 2.2.0 (beta)
 
