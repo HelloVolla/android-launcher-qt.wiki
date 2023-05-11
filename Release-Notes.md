@@ -1,3 +1,7 @@
+## 2.2.4
+
+* Fix for sorting of the message collection
+
 ## 2.2.3
 
 * For new Singal intergraion see the notes of the last beta release.
