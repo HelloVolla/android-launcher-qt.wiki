@@ -1,3 +1,8 @@
+## 2.2.5 (beta)
+
+* Button to share notes
+* Warning, if user activates Signal integraton and signal app is not installed
+
 ## 2.2.4
 
 * Fix for sorting of the message collection
