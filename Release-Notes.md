@@ -1,3 +1,7 @@
+## 2.2.6 (beta)
+
+* Adjust font size for Noto Sans, that is used with Volla OS 12
+
 ## 2.2.5 (beta)
 
 * Button to share notes
