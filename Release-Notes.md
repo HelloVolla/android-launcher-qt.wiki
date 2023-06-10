@@ -1,3 +1,7 @@
+## 2.2.7
+
+* Fix to make AOSP contact app visible, if installed
+
 ## 2.2.6 (beta)
 
 * Adjust font size for Noto Sans, that is used with Volla OS 12
