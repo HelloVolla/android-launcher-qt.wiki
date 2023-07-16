@@ -1,3 +1,9 @@
+## 2.2.9 (beta)
+
+* If colored icons are selected, the launcher alse replaces the Volla app icons with the orginal app icons
+* If the user taps on a message, the thread is opened in the SMS or Signal app
+* Fix for missing Signal messages, if attached images caused a security exception
+
 ## 2.2.7
 
 * Fix to make AOSP contact app visible, if installed
