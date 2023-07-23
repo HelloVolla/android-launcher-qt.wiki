@@ -1,3 +1,11 @@
+## 2.2.10 (beta)
+
+* Fix for too long labels in quick menu
+
+### Known issues
+
+* App crashes, if you call people or thread collection because of a modified datamodel. You can delete the app data to fix it. 
+
 ## 2.2.9 (beta)
 
 * If colored icons are selected, the launcher alse replaces the Volla app icons with the orginal app icons
