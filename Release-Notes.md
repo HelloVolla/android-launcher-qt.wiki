@@ -1,3 +1,7 @@
+## 2.2.11 (beta)
+
+* Introducing Startpage as the default search engine
+
 ## 2.2.10 (beta)
 
 * Fix for too long labels in quick menu
