@@ -1,3 +1,7 @@
+## 2.2.23
+
+* Fix for data model migration of Signal message cache
+
 ## 2.2.11 (beta)
 
 * Introducing Startpage as the default search engine
