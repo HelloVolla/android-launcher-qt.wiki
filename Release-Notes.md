@@ -1,4 +1,9 @@
-## 2.2.23
+## 2.2.13 (beta)
+
+* Placeholder image for missing image attachment because of security exception
+* Fix for not applied date filter for Signal massages in collections
+
+## 2.2.12
 
 * Fix for data model migration of Signal message cache
 
