@@ -1,3 +1,7 @@
+## 2.2.15 (beta)
+
+* Fix for Signal replies in thread collection view
+
 ## 2.2.13 (beta)
 
 * Placeholder image for missing image attachment because of security exception
