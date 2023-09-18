@@ -1,4 +1,4 @@
-## 2.2.15 (beta)
+## 2.2.15
 
 * Fix for Signal replies in thread collection view
 
