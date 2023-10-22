@@ -1,3 +1,10 @@
+## 2.2.16 (beta)
+
+* Option to remove apps in app grid in conext menu
+* Custized icons for frequently used apps in Belgium
+* Fix for missing images in news collection
+* Fix for removed characters while editing notes 
+
 ## 2.2.15
 
 * Fix for Signal replies in thread collection view
