@@ -1,3 +1,7 @@
+## 2.2.17
+
+* Fix for library import that can cause a restart loop
+
 ## 2.2.16 (beta)
 
 * Option to remove apps in app grid in conext menu
