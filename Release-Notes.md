@@ -1,3 +1,12 @@
+## 2.2.19 (beta)
+
+* Fix for background color of dialog views
+
+## 2.2.18 (beta)
+
+* Fix for editing notes
+* Fix for Dutch translation
+
 ## 2.2.17
 
 * Fix for library import that can cause a restart loop
