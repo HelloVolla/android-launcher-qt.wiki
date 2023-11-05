@@ -1,4 +1,9 @@
-## 2.2.19 (beta)
+## 2.2.20 (beta)
+
+* Fix for missing Signal messages in collection
+* Fix for editing notes
+
+## 2.2.19
 
 * Fix for background color of dialog views
 
