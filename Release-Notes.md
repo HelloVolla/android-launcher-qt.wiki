@@ -1,4 +1,11 @@
-## 2.2.20 (beta)
+## 2.3.0 (beta)
+
+* Introducing plugins for springboard skills. Developers can now cotnribute with their own ideas for the smart textfield: https://github.com/HelloVolla/android-launcher-plugin
+  * Go to the launcher's settings and tapon the skills section 
+  * Activate the "hello world" skills for demonstration purpose. Tip on the into button to get a description.
+  * Swipe to the springboard and  start typing. 
+
+## 2.2.20
 
 * Fix for missing Signal messages in collection
 * Fix for editing notes
