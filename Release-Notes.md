@@ -1,3 +1,9 @@
+## 2.3.1 (beta)
+
+* Improved plugins for asynchronous web service requests. See example for Wikipedia search .
+* Fix for red dot at apps for unread short messages or calls, if the app grid is set as start view.
+* Fix for diappearing of Android shortcuts in app grid.
+
 ## 2.3.0 (beta)
 
 * Introducing plugins for springboard skills. Developers can now cotnribute with their own ideas for the smart textfield: https://github.com/HelloVolla/android-launcher-plugin
