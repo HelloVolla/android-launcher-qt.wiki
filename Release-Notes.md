@@ -1,3 +1,8 @@
+## 2.3.2
+
+* Public introduction of the plug-in mechanism for the springboard's smart textfield. See release not for 2.3.0
+* Fix for app grid
+
 ## 2.3.1 (beta)
 
 * Improved plugins for asynchronous web service requests. See example for Wikipedia search .
