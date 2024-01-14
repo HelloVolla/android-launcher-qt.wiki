@@ -1,3 +1,10 @@
+## 2.3.3 (beta)
+
+* Fix for security mode status, if the user toggled the state with Android quick settings
+* Fix for wrong context menu item for apps, if Android shortcuts are used
+* Fix for Dutch translation
+* Fix for margins of app context menu
+
 ## 2.3.2
 
 * Public introduction of the plug-in mechanism for the springboard's smart textfield. See release not for 2.3.0
