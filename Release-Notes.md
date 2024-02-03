@@ -1,4 +1,4 @@
-## 2.3.3 (beta)
+## 2.3.3
 
 * Fix for security mode status, if the user toggled the state with Android quick settings
 * Fix for wrong context menu item for apps, if Android shortcuts are used
