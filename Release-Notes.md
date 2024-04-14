@@ -1,3 +1,7 @@
+## 2.3.4 (beta)
+
+* Dialog for activating voice recognition option for the virtual keyboard
+
 ## 2.3.3
 
 * Fix for security mode status, if the user toggled the state with Android quick settings
