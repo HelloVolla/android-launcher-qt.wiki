@@ -1,9 +1,6 @@
 ## 2.4.0 (beta)
 
 * Implicitly mark SMS as read if shown in collections
-
-## 2.3.5 (beta)
-
 * Fix for checling voice recognition option for the virtual keyboard
 
 ## 2.3.4 (beta)
