@@ -1,3 +1,8 @@
+## 2.4.5 (beta)
+
+* Prepare Fossify apps as system apps
+* Fis for Signal read status
+
 ## 2.4.0 (beta)
 
 * Implicitly mark SMS as read if shown in collections
