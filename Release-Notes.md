@@ -1,3 +1,7 @@
+## 2.4.6 (beta)
+
+* SMS read status is now updated, if a user calls the message dialog from the thread collection 
+
 ## 2.4.5 (beta)
 
 * Prepare Fossify apps as system apps
