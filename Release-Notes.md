@@ -1,3 +1,8 @@
+## 2.4.7 
+
+* See features and fices from previous beta releases
+* Fix for calling the calendar from quick menu
+
 ## 2.4.6 (beta)
 
 * SMS read status is now updated, if a user calls the message dialog from the thread collection 
