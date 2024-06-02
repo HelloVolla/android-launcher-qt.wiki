@@ -1,6 +1,12 @@
+## 2.4.8 (beta)
+
+- Applying presets of cutomized operating system
+- Catching empty password for securty mode
+- Fix for calling the gallery app in quick menu, if the opersting system was not updated
+
 ## 2.4.7 
 
-* See features and fices from previous beta releases
+* See features and fixes from previous beta releases
 * Fix for calling the calendar from quick menu
 
 ## 2.4.6 (beta)
