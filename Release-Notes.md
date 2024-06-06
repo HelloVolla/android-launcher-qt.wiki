@@ -1,4 +1,9 @@
-## 2.4.8 (beta)
+## 2.4.9 (beta)
+
+- Fix for translation of dialog window for speech to text setup
+- Fix for custem quick menu presets....................
+
+## 2.4.8
 
 - Applying presets of cutomized operating system
 - Catching empty password for securty mode
