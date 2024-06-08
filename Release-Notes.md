@@ -1,4 +1,9 @@
-## 2.4.9 (beta)
+## 2.4.10 (beta)
+
+- Introducing red dot notificatio batch for all apps
+- Fix for fade out titles in collection view
+
+## 2.4.9
 
 - Fix for translation of dialog window for speech to text setup
 - Fix for custem quick menu presets....................
