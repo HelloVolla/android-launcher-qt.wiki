@@ -1,4 +1,4 @@
-## 2.4.10 (beta)
+## 2.4.10
 
 - Introducing red dot notificatio batch for all apps
 - Fix for fade out titles in collection view
