@@ -1,3 +1,11 @@
+## 2.4.11 (beta)
+
+- Intorducing Chinese language support
+- Fix for red dots for app grid as start page
+- Fix for invalid quick menu presets
+- Fix for remaining STT setup notification
+- Fix for onboarding
+
 ## 2.4.10
 
 - Introducing red dot notificatio batch for all apps
