@@ -1,3 +1,9 @@
+## 2.4.14 (beta)
+
+- Fix for unexpected empty lines between paragraphs in notes
+- Fix for unexpected empty note
+- Fix for unexpected missing Signal integraion (experimental)
+
 ## 2.4.11 (beta)
 
 - Intorducing Chinese language support
