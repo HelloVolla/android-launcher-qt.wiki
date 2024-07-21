@@ -1,3 +1,11 @@
+## 2.4.16 (beta)
+
+- Fix for false positive red dots in app grid. 
+
+### Known issues
+
+- Red dot is shown even it disabled for a specific app in its notification settings.
+
 ## 2.4.14 (beta)
 
 - Fix for unexpected empty lines between paragraphs in notes
