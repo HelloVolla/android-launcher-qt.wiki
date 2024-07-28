@@ -1,3 +1,7 @@
+## 2.4.17 (beta)
+
+- Fix for crashes after some system notifications
+
 ## 2.4.16 (beta)
 
 - Fix for false positive red dots in app grid. 
