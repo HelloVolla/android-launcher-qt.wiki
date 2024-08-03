@@ -1,6 +1,7 @@
-## 2.4.17 (beta)
+## 2.4.17
 
 - Fix for crashes after some system notifications
+- See also the details of the previous beta versions
 
 ## 2.4.16 (beta)
 
