@@ -1,3 +1,10 @@
+## 2.4.19
+
+- Prepare Fossify default calendar app on Volla Phone Quintus
+- Fix for lock screen background after first start
+- Fix for Belgium app labels
+- Fix for Dutch translation
+
 ## 2.4.17
 
 - Fix for crashes after some system notifications
