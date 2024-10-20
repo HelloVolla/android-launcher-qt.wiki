@@ -1,3 +1,8 @@
+## 2.4.20
+
+- Fix for app icon and name mapping for Volla Messages and Fossify music app on Volla Phone Quintus
+- Extended translations for Dutch app names
+
 ## 2.4.19
 
 - Prepare Fossify default calendar app on Volla Phone Quintus
