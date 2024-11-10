@@ -1,3 +1,9 @@
+## 2.4.22
+
+- Fix for redundant app groups after activating security mode
+- Fix for broken quick menu for calendar on Volla Phone Quintus
+- Additional app icon and name mappings
+
 ## 2.4.20
 
 - Fix for app icon and name mapping for Volla Messages and Fossify music app on Volla Phone Quintus
