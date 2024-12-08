@@ -1,3 +1,11 @@
+## 3.0 (beta)
+
+- Hybrid version for smartphones and tablets
+- Introducing widgets for tablets
+- Introducing quick app switch bar for tablets
+- Introducing landscape mode for tablets
+- Introducing live content support for springboard plugins. New plugins will to be available later with public release.
+
 ## 2.4.22
 
 - Fix for redundant app groups after activating security mode
