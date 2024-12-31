@@ -1,3 +1,9 @@
+## 3.0.6
+
+- Fix of app icon mapping
+- Fix of margings
+- Fix of app search with missing group buttons and headlines in the result
+
 ## 3.0 (beta)
 
 - Hybrid version for smartphones and tablets
