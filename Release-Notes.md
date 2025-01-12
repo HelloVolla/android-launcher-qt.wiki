@@ -1,3 +1,8 @@
+## 3.0.7 (beta)
+
+- Fix for reset of colored app icons setting after reboot
+- Fix for too much requests of weather API on tablet
+
 ## 3.0.6
 
 - Fix of app icon mapping
