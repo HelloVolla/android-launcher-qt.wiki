@@ -1,3 +1,9 @@
+## 3.0.8 (beta)
+
+- Fix for wrong captured calendar events from springboard's smart textfield
+- Fix for crash after sending SMS if the thread only contains messages from user as a sender
+- Fix for lost location selection for calendar widget on tablet
+
 ## 3.0.7 (beta)
 
 - Fix for reset of colored app icons setting after reboot
