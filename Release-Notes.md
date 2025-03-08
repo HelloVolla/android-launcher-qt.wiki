@@ -1,4 +1,8 @@
-## 3.0.8 (beta)
+## 3.0.9
+
+- Fix for wrong captured calendar events from springboard's smart textfield
+
+## 3.0.8
 
 - Fix for wrong captured calendar events from springboard's smart textfield
 - Fix for crash after sending SMS if the thread only contains messages from user as a sender
