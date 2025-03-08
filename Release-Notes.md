@@ -1,4 +1,4 @@
-## 3.0.9
+## 3.0.9 (beta)
 
 - Fix for wrong captured calendar events from springboard's smart textfield
 
