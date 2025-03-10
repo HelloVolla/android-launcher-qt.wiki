@@ -1,3 +1,7 @@
+## 3.0.10 (beta)
+
+- Fix for disappearing keyboard while switching virtual keyboard
+
 ## 3.0.9 (beta)
 
 - Fix for wrong captured calendar events from springboard's smart textfield
