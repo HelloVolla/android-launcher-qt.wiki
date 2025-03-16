@@ -1,4 +1,8 @@
-## 3.0.10 (beta)
+## 3.0.11 (beta)
+
+- Fix for wrong colored phone app icon, if Fossify phone app is set as default
+
+## 3.0.10
 
 - Fix for disappearing keyboard while switching virtual keyboard
 
