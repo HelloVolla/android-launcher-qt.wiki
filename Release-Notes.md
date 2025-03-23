@@ -1,3 +1,8 @@
+## 3.0.12 (beta)
+
+- Introducing widget settings for tablet to disable and enable seleted widgets
+- Fix for too many weather API requests for weather widget
+
 ## 3.0.11 (beta)
 
 - Fix for wrong colored phone app icon, if Fossify phone app is set as default
