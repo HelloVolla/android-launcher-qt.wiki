@@ -1,4 +1,4 @@
-## 3.0.12 (beta)
+## 3.0.12
 
 - Introducing widget settings for tablet to disable and enable seleted widgets
 - Fix for too many weather API requests for weather widget
