@@ -1,3 +1,7 @@
+## 3.0.13 (beta)
+
+- Fix for broken weather widget on tablet
+
 ## 3.0.12
 
 - Introducing widget settings for tablet to disable and enable seleted widgets
