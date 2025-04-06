@@ -1,4 +1,8 @@
-## 3.0.13 (beta)
+## 3.1.0
+
+* Introducing transparent light mode for light wallpaper
+
+## 3.0.13
 
 - Fix for broken weather widget on tablet
 
