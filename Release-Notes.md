@@ -1,4 +1,4 @@
-## 3.1.0
+## 3.1.0 (beta)
 
 * Introducing transparent light mode for light wallpaper
 
