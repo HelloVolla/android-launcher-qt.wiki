@@ -1,3 +1,7 @@
+## 3.1.3
+
+Introducing custom search engine, if preset file for customization paramater is available in the system.  
+
 ## 3.1.0 (beta)
 
 * Introducing transparent light mode for light wallpaper
