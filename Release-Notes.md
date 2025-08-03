@@ -1,6 +1,18 @@
+## 4.0.0 (beta)
+
+* Introducing grouped apps
+
+## 3.2.2 (beta)
+
+* Fix for quick menu to launch apps after introducing cloned app support
+
+## 3.2.0 (beta)
+
+* Introducing cloned app support
+
 ## 3.1.3
 
-Introducing custom search engine, if preset file for customization paramater is available in the system.  
+* Introducing custom search engine, if preset file for customization paramater is available in the system.  
 
 ## 3.1.0 (beta)
 
