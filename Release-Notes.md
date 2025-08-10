@@ -1,3 +1,10 @@
+## 4.0.4 (beta)
+
+* Fix for launching cloned apps 
+* Fix for false positive cloned apps for other user accounts of the device
+* Fix for adding adding cloned apps to quick menu
+* Fix for launching cloned apps in quick menu
+
 ## 4.0.0 (beta)
 
 * Introducing grouped apps
