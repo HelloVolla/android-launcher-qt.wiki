@@ -1,3 +1,8 @@
+## 4.0.6 (beta)
+
+* Introducing redial option in quick menu
+* Updated translations 
+
 ## 4.0.4 (beta)
 
 * Fix for launching cloned apps 
