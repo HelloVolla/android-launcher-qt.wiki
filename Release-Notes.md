@@ -1,3 +1,9 @@
+## 4.9.7 (beta)
+
+* Introducing adding new contact with smart textfield
+* Disabling password field for security mode, if checkbox for keeping previous password is enabled
+* Fix for empty quick menu after update to the last beta release
+
 ## 4.0.6 (beta)
 
 * Introducing redial option in quick menu
