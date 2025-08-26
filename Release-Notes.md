@@ -1,3 +1,7 @@
+## 4.0.8 (beta)
+
+* Introducing adding contact for speed dial in quick menu
+
 ## 4.9.7 (beta)
 
 * Introducing adding new contact with smart textfield
