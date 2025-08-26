@@ -1,3 +1,7 @@
+## 4.0.9 (beta)
+
+* Hot fix for blocked password fielld to unlock security mode 
+
 ## 4.0.8 (beta)
 
 * Introducing adding contact for speed dial in quick menu
