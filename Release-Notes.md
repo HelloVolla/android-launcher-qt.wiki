@@ -1,40 +1,12 @@
-## 4.0.9 (beta)
+## 4.0.9 
 
-* Hot fix for blocked password fielld to unlock security mode 
-
-## 4.0.8 (beta)
-
+* Intruducing custom app groups
+* Introducing cloned app support
+* Introducing redial option in quick menu
 * Introducing adding contact for speed dial in quick menu
-
-## 4.9.7 (beta)
-
 * Introducing adding new contact with smart textfield
 * Disabling password field for security mode, if checkbox for keeping previous password is enabled
-* Fix for empty quick menu after update to the last beta release
-
-## 4.0.6 (beta)
-
-* Introducing redial option in quick menu
-* Updated translations 
-
-## 4.0.4 (beta)
-
-* Fix for launching cloned apps 
-* Fix for false positive cloned apps for other user accounts of the device
-* Fix for adding adding cloned apps to quick menu
-* Fix for launching cloned apps in quick menu
-
-## 4.0.0 (beta)
-
-* Introducing grouped apps
-
-## 3.2.2 (beta)
-
-* Fix for quick menu to launch apps after introducing cloned app support
-
-## 3.2.0 (beta)
-
-* Introducing cloned app support
+* Updated translations
 
 ## 3.1.3
 
