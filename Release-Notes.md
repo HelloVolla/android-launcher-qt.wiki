@@ -1,3 +1,7 @@
+## 4.0.12
+
+* Hot fix for not responding app context menu items
+
 ## 4.0.11
 
 * Hot fix for quick menu containing apps 
