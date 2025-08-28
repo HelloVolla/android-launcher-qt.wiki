@@ -1,3 +1,7 @@
+## 4.0.11
+
+* Hot fix for quick menu containing apps 
+
 ## 4.0.9 
 
 * Intruducing custom app groups
