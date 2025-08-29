@@ -2,7 +2,7 @@
 
 * Introducing Hindi translation
 * Hot fix for removing app from custom group
-* Hot fix for caputuring calendar event
+* Hot fix for caputuring calendar event in smart textfield
 
 ## 4.0.12
 
