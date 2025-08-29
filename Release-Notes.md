@@ -1,3 +1,9 @@
+## 4.0.13
+
+* Introducing Hindi translation
+* Hot fix for removing app from custom group
+* Hot fix for caputuring calendar event
+
 ## 4.0.12
 
 * Hot fix for not responding app context menu items
