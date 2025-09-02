@@ -1,3 +1,8 @@
+## 4.0.14
+
+* Introducing tranlations for Polish, Serbian and Russian language. Norwegian is prepared and pending.
+* Modified redial function, that opens the dialer for additional confirmaion.
+
 ## 4.0.13
 
 * Introducing Hindi translation
