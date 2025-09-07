@@ -1,3 +1,9 @@
+## 4.0.15
+
+* Intruducing experimental accent color setting
+* Fixing disabling speed dial quick menu option
+* Fixing renaming custom groups
+
 ## 4.0.14
 
 * Introducing tranlations for Polish, Serbian and Russian language. Norwegian is prepared and pending.
