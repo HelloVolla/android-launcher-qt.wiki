@@ -1,4 +1,8 @@
-## 4.0.15
+## 4.0.16 (beta)
+
+* Fix for pinned shortcuts in custom groups
+
+## 4.0.15 (beta)
 
 * Intruducing experimental accent color setting
 * Fixing disabling speed dial quick menu option
