@@ -1,3 +1,7 @@
+## 4.0.17 (beta)
+
+* Fix for text color of button for accent color selection
+
 ## 4.0.16 (beta)
 
 * Fix for pinned shortcuts in custom groups
