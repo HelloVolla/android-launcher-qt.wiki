@@ -1,4 +1,4 @@
-## 4.0.17 (beta)
+## 4.0.17
 
 * Fix for text color of button for accent color selection
 
