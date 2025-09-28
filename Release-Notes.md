@@ -1,4 +1,9 @@
-## 4.0.17
+## 4.0.19
+
+* Fix for showing notes https://github.com/HelloVolla/android-launcher-qt/issues/299
+* Fix for wrong password error message https://github.com/HelloVolla/android-launcher-qt/issues/270
+
+## 4.0.17 (beta)
 
 * Fix for text color of button for accent color selection
 
