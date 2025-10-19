@@ -1,3 +1,7 @@
+## 4.1.0
+
+* Introducing optional switch of quick menu to left side
+
 ## 4.0.19
 
 * Fix for showing notes https://github.com/HelloVolla/android-launcher-qt/issues/299
