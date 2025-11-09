@@ -1,3 +1,8 @@
+## 4.1.1 (beta)
+
+* Fix for adding any app to an existing custom group
+* Completed Portuguese translation
+
 ## 4.1.0
 
 * Introducing optional switch of quick menu to left side
