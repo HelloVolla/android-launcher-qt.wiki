@@ -1,3 +1,8 @@
+## 4.1.2 (beta)
+
+* Introducing favorits for app groups. Re-create custom groups, if you have tried 4.1.1 beta version.
+* Fixing Japanese translation
+
 ## 4.1.1 (beta)
 
 * Fix for adding any app to an existing custom group
