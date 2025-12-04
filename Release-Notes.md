@@ -1,3 +1,7 @@
+## 4.1.3
+
+* Release with patches of previous beta versions
+
 ## 4.1.2 (beta)
 
 * Introducing favorits for app groups. Re-create custom groups, if you have tried 4.1.1 beta version.
