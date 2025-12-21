@@ -1,3 +1,8 @@
+## 4.1.4
+
+* Introducing Turkish tranlation
+* Fix for theme switch
+
 ## 4.1.3
 
 * Release with patches of previous beta versions
