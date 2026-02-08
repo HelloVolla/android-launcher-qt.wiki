@@ -1,3 +1,14 @@
+## 4.1.7 (beta)
+
+- Fix for opening filtered app
+- Fix for adding filtered app to custom group
+- Fix for missing emojies
+
+## 4.1.6 (beta)
+
+- Introducing custom app icon for Volla Hub community app
+- Custom app icon for Fossify messages app
+
 ## 4.1.4
 
 * Introducing Turkish tranlation
