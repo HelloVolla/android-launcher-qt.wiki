@@ -1,3 +1,7 @@
+## 4.1.8 (beta)
+
+- Workaround for failed Signal message from springboard because of dropped Intent filter ACTION_SENTTO.
+
 ## 4.1.7 (beta)
 
 - Fix for opening filtered app
