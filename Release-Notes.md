@@ -1,4 +1,4 @@
-## 4.1.8 (beta)
+## 4.1.8
 
 - Workaround for failed Signal message from springboard because of dropped Intent filter ACTION_SENTTO.
 
