@@ -1,4 +1,4 @@
-## 4.2.0
+## 4.2.0 (beta)
 
 - Introduction of reflecting and using system font setting
 
