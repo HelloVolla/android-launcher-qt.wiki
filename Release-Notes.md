@@ -1,3 +1,7 @@
+## 4.2.0
+
+- Introduction of reflecting and using system font setting
+
 ## 4.1.8
 
 - Workaround for failed Signal message from springboard because of dropped Intent filter ACTION_SENTTO.
