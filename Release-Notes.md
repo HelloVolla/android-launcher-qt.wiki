@@ -1,3 +1,8 @@
+## 4.2.2 (beta)
+
+- Fixing loading some fonts
+- Introducing speed dial widget
+
 ## 4.2.0 (beta)
 
 - Introduction of reflecting and using system font setting
