@@ -1,3 +1,8 @@
+## 4.2.3 (beta)
+
+- Introduce option to hide app names
+- Fix for widget settings to avoid activated widgets on smartphone after update 
+
 ## 4.2.2 (beta)
 
 - Fixing loading some fonts
