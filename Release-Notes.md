@@ -1,6 +1,7 @@
 ## 4.2.4 (beta)
 
 - Minor fix for the inner margin of the red dot menu
+- Light mode doesn't bright up background image any more
 
 ## 4.2.3 (beta)
 
