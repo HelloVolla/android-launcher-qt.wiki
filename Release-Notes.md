@@ -1,3 +1,7 @@
+## 4.2.4 (beta)
+
+- Minor fix for the inner margin of the red dot menu
+
 ## 4.2.3 (beta)
 
 - Introduce option to hide app names
