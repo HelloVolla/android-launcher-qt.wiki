@@ -1,3 +1,7 @@
+## 4.2.5
+
+- Fix for weather widget setting
+
 ## 4.2.4
 
 - Minor fix for the inner margin of the red dot menu
