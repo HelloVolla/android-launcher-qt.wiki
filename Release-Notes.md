@@ -1,3 +1,7 @@
+## 4.2.6 (beta)
+
+- Fix for missing icon for some feeds in the news collection view.
+
 ## 4.2.5
 
 - Fix for weather widget setting
