@@ -1,3 +1,8 @@
+## 4.2.8 (beta)
+
+- Introducing default feed icon
+- Fix for removing app from custom group
+
 ## 4.2.7 (beta)
 
 - Fix for flashing screen
