@@ -1,3 +1,8 @@
+## 4.3.0 (beta)
+
+- Introducing swipe down function on springboard to activate textfield and show keyboard
+- Introducing Brave search option
+
 ## 4.2.8 (beta)
 
 - Introducing default feed icon
