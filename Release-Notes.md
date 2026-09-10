@@ -1,3 +1,7 @@
+## 4.3.1 (beta)
+
+- Introduction of info button for a short discription how to add a news source
+
 ## 4.3.0 (beta)
 
 - Introducing swipe down function on springboard to activate textfield and show keyboard
