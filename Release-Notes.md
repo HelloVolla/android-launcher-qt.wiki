@@ -1,3 +1,7 @@
+## 4.3.2 (beta)
+
+- Hot fix for quick menu background height
+
 ## 4.3.1 (beta)
 
 - Introduction of info button for a short discription how to add a news source
