@@ -1,3 +1,8 @@
+## 4.3.3
+
+- Hot fix for feed subscription
+- See also the fixes and features of last beta releases
+
 ## 4.3.2 (beta)
 
 - Hot fix for quick menu background height
