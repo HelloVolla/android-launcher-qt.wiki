@@ -1,3 +1,8 @@
+## 4.3.4 (beta)
+
+- Fix for RSS and Atom feed search
+- Apply swipe to search for apps and collections
+
 ## 4.3.3
 
 - Hot fix for feed subscription
