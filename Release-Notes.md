@@ -1,7 +1,11 @@
+## 4.3.5 (beta)
+
+- Introducing crollable quick menu (thanks to community contributor)
+
 ## 4.3.4 (beta)
 
 - Fix for RSS and Atom feed search
-- Apply swipe to search for apps and collections
+- Apply swipe to search for apps and collections (thanks to community contributor)
 
 ## 4.3.3
 
