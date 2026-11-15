@@ -1,3 +1,8 @@
+## 4.3.6 (beta)
+
+- Fix for broken execution of quick menu selection
+- Fix for sending signal messages from springboard
+
 ## 4.3.5 (beta)
 
 - Introducing crollable quick menu (thanks to community contributor)
