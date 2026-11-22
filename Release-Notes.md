@@ -1,4 +1,8 @@
-## 4.3.6 (beta)
+## 4.3.7 (beta)
+
+- Fix for black screen on Volla OS 17
+
+## 4.3.6
 
 - Fix for broken execution of quick menu selection
 - Fix for sending signal messages from springboard
