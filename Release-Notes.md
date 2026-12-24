@@ -1,3 +1,7 @@
+## 4.3.8 (beta)
+
+- Make swipe down for text input optional
+
 ## 4.3.7 (beta)
 
 - Fix for black screen on Volla OS 17
